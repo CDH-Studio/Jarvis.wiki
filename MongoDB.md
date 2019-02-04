@@ -1,4 +1,5 @@
-# Windows
+# Setup
+## Windows 
 1. Download MongoDB Community Server from [here](https://www.mongodb.com/download-center/community)
 2. Run the installer.
 3. Add '\<install path\>\MongoDB\Server\4.0\bin' to the PATH environment variable.
