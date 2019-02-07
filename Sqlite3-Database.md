@@ -6,3 +6,7 @@
 DB_CONNECTION=sqlite
 DB_DATABASE=jasper_dev
 ```
+
+# Migration
+* Run `adonis migration:run` to generate the tables. 
+* Run `adonis migration:rollback` to purge the tables.
