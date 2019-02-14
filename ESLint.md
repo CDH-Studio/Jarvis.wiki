@@ -7,7 +7,7 @@
 * Go to extentions and download "ESLint"
 
 ### Manual Testing
-* Type `yarn lint-client`
+* Type `yarn lint`
 
 ### Ignoring ESLint [Not Recommended]
 * For in line use: `// eslint-disable-line`
