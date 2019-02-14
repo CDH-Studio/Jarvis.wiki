@@ -1,8 +1,5 @@
 # Installation
 
-### Global Installation
-* Type `$ npm install -g eslint` in cmd
-
 ### VSCode
 * Go to extentions and download "ESLint"
 
