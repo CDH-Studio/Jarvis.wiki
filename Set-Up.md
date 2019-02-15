@@ -13,7 +13,7 @@ Within the directory /Jasper write the following to install all dependencies:
 
 ## Running The Application
 To start the application run
-* `yarn start` or `adonis serve` if you have Adonis installed
+* `yarn start` or `adonis serve`
 
 To run test if your code meets coding coventions
 * run `yarn lint`
