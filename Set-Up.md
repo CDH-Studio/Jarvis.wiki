@@ -1,8 +1,11 @@
 # Adonis
 ## Prerequisites
 
-Install Node.js [here](https://nodejs.org/en/download/)
-Install Yarn [here](https://yarnpkg.com/lang/en/docs/install/#windows-stable)
+* Install Node.js [here](https://nodejs.org/en/download/)
+
+* Install Yarn [here](https://yarnpkg.com/lang/en/docs/install/#windows-stable)
+
+* Install Adonis with `yarn add global @adonisjs/cli`
 ### CMD
 
 Within the directory /Jasper write the following to install all dependencies:
