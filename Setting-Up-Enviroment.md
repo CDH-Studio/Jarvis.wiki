@@ -1,0 +1,57 @@
+# Adonis
+## Prerequisites
+
+Install Node.js [here](https://nodejs.org/en/download/)
+Install Yarn [here](https://yarnpkg.com/lang/en/docs/install/#windows-stable)
+### CMD
+
+Within the directory /Jasper write the following to install all dependencies:
+* `yarn install`
+
+## Running The Application
+To start the application run
+* `yarn start` or `adonis serve` if you have Adonis installed
+
+To run test if your code meets coding coventions
+* run `yarn lint`
+
+***
+# SQLite
+
+1. Download [the database file](https://github.com/TunaButter/jasper_db/blob/master/jasper_dev.db?raw=true) and place it under the `<App root directory>/database` folder.
+
+2. Make sure your `.env` has the following lines:
+```
+DB_CONNECTION=sqlite
+DB_DATABASE=jasper_dev
+```
+
+## Migration
+* Run `adonis migration:run` to generate the tables. 
+* Run `adonis migration:rollback` to purge the tables.
+
+## Sqlite shell (Optional)
+### Windows(64-bit)
+1. Download [the binaries](https://sqlite.org/2018/sqlite-dll-win64-x64-3260000.zip) and [the command line tool](https://sqlite.org/2018/sqlite-tools-win32-x86-3260000.zip) and place them under `C:\Windows\System32`
+2. Open a command line tool from the `<App root directory>/database` and run `sqlite3 jasper_dev.db`
+
+
+## References
+
+* [SQLite 3 Commands](https://www.sitepoint.com/getting-started-sqlite3-basic-commands/)
+
+***
+# ESLint
+
+## VSCode
+* Go to extentions and download "ESLint"
+
+## Manual Testing
+* Type `yarn lint`
+
+## Ignoring ESLint [Not Recommended]
+* For in line use: `// eslint-disable-line`
+* For the whole file use: `eslint no-use-before-define: 0 */  // --> OFF`
+
+## References
+* [ESLint Docs](https://eslint.org/docs/user-guide/getting-started)
