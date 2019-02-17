@@ -58,3 +58,7 @@ DB_DATABASE=jasper_dev
 
 ## References
 * [ESLint Docs](https://eslint.org/docs/user-guide/getting-started)
+
+***
+# Outlook 
+1. Download [this script](https://github.com/TunaButter/jasper_db/blob/master/room.sql?raw=true) and put it in `database/`
