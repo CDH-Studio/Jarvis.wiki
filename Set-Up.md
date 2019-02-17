@@ -67,3 +67,5 @@ DB_DATABASE=jasper_dev
     * Username: cdhj_rooms@outlook.com
     * Password: TheJarvis
 You will only have to do this once. The application will refresh the access token every half hour as long as it is running.
+
+3. You may [log into Outlook](https://login.live.com/login.srf?wa=wsignin1.0&rpsnv=13&ct=1550409622&rver=7.0.6737.0&wp=MBI_SSL&wreply=https%3a%2f%2foutlook.live.com%2fowa%2f%3fRpsCsrfState%3d081f66df-1481-3899-cbfb-36f08078a725&id=292841&aadredir=1&whr=gmail.com&CBCXT=out&lw=1&fl=dob%2cflname%2cwld&cobrandid=90015) using the above credentials view the schedules(calendars) of mock rooms.  
