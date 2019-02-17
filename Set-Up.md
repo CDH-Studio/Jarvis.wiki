@@ -61,4 +61,9 @@ DB_DATABASE=jasper_dev
 
 ***
 # Outlook 
-1. Download [this script](https://github.com/TunaButter/jasper_db/blob/master/room.sql?raw=true) and put it in `database/`
+1. Download [this script](https://github.com/TunaButter/jasper_db/blob/master/room.sql?raw=true) and put it in `database/`. To execute the script, within the sqlite3 shell, run `.read room.sql`. This will populate the database with some mock rooms whose schedules are hosted on the Outlook account.
+
+2. To get access token from the Outlook account, go to `http://localhost:3333/authenticate` where you will be prompted to login. Use the following credentials:
+    * Username: cdhj_rooms@outlook.com
+    * Password: TheJarvis
+You will only have to do this once. The application will refresh the access token every half hour as long as it is running.
