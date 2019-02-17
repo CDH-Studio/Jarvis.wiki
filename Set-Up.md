@@ -63,8 +63,19 @@ DB_DATABASE=jasper_dev
 # Outlook 
 1. Download [this script](https://github.com/TunaButter/jasper_db/blob/master/room.sql?raw=true) and put it in `database/`. To execute the script, within the sqlite3 shell, run `.read room.sql`. This will populate the database with some mock rooms whose schedules are hosted on the Outlook account.
 
-2. To get access token from the Outlook account, go to `http://localhost:3333/authenticate` where you will be prompted to login. Use the following credentials (**You will only have to do this once. The application will refresh the access token every half hour as long as it is running**):
+2. Add these lines to the `.env` file:
+```
+  MICROSOFT_APP_ID=292802e3-a198-4e18-ab66-8ea5e7968922
+  MICROSOFT_APP_PASSWORD=beguX64??cjmDDRVIJ676+!
+  MICROSOFT_REDIRECT_URI=http://localhost:3333/authorize
+  MICROSOFT_SCOPES=user.read calendars.readwrite openid profile offline_access 
+  MICROSOFT_HOST=https://login.microsoftonline.com
+  MICROSOFT_AUTHORIZE_ENDPOINT=common/oauth2/v2.0/authorize
+  MICROSOFT_TOKEN_ENDPOINT=common/oauth2/v2.0/token
+```
+
+3. To get access token from the Outlook account, go to `http://localhost:3333/authenticate` where you will be prompted to login. Use the following credentials (**You will only have to do this once. The application will refresh the access token every half hour as long as it is running**):
     * Username: cdhj_rooms@outlook.com
     * Password: TheJarvis
 
-3. You may [log into Outlook](https://login.live.com/login.srf?wa=wsignin1.0&rpsnv=13&ct=1550409622&rver=7.0.6737.0&wp=MBI_SSL&wreply=https%3a%2f%2foutlook.live.com%2fowa%2f%3fRpsCsrfState%3d081f66df-1481-3899-cbfb-36f08078a725&id=292841&aadredir=1&whr=gmail.com&CBCXT=out&lw=1&fl=dob%2cflname%2cwld&cobrandid=90015) using the above credentials view the schedules(calendars) of mock rooms.  
+4. You may [log into Outlook](https://login.live.com/login.srf?wa=wsignin1.0&rpsnv=13&ct=1550409622&rver=7.0.6737.0&wp=MBI_SSL&wreply=https%3a%2f%2foutlook.live.com%2fowa%2f%3fRpsCsrfState%3d081f66df-1481-3899-cbfb-36f08078a725&id=292841&aadredir=1&whr=gmail.com&CBCXT=out&lw=1&fl=dob%2cflname%2cwld&cobrandid=90015) using the above credentials view the schedules(calendars) of mock rooms.  
