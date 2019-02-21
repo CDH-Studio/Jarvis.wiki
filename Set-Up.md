@@ -39,7 +39,8 @@ DB_DATABASE=jasper_dev
 2. Open a command line tool from the `<App root directory>/database` and run `sqlite3 jasper_dev.db`
 
 ## Populating the Database
-* Use the follow query to populate the database with booking information
+1. Save the following query in `datanase/` as populate.sql
+2. Within the sqlite3 shell, run `.read populate.sql`. This will populate the database with some mock rooms whose schedules are hosted on the Outlook account.
 ```
 values("0ASIS", "IC CONF OTT-235 Queen-Oasis CONF IC", 0, "East", "Contact IT Service Desk", 22, 42, 1, 1, 0, 1, 1, 0, 1,"PC has Video"," ","insertCalendarHere"),
 ("101A (E)", "IC CONF OTT-235 Queen101A CONF IC", 1, "East", "343-291-3070", 6, 7, 0, 0, 0, 1, 0, 0, 1,"Plasma"," ","insertCalendarHere"),
