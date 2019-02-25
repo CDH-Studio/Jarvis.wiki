@@ -32,6 +32,7 @@ DB_DATABASE=jasper_dev
 ## Migration
 * Run `adonis migration:run` to generate the tables. 
 * Run `adonis migration:rollback` to purge the tables.
+* Run `adonis migration:refresh` to perform a rollback and then runfrom start
 
 ## Sqlite shell (Optional)
 ### Windows(64-bit)
