@@ -40,7 +40,7 @@ DB_DATABASE=jasper_dev
 2. Open a command line tool from the `<App root directory>/database` and run `sqlite3 jasper_dev.db`
 
 ## Populating the Database
-1. Save the following query in `datanase/` as populate.sql
+1. Save the following query in `database/` as populate.sql
 2. Within the sqlite3 shell, run `.read populate.sql`. This will populate the database with some mock rooms whose schedules are hosted on the Outlook account.
 ```
 delete from rooms;
