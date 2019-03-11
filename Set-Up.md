@@ -33,7 +33,7 @@ DB_DATABASE=jasper_dev
 * Run `adonis migration:run` to generate the tables. 
 * Run `adonis migration:rollback` to purge the tables.
 * Run `adonis migration:refresh` to perform a rollback and then runfrom start
-
+* Run `adonis seed` to populate databases tables
 ## Sqlite shell (Optional)
 ### Windows(64-bit)
 1. Download [the binaries](https://sqlite.org/2018/sqlite-dll-win64-x64-3260000.zip) and [the command line tool](https://sqlite.org/2018/sqlite-tools-win32-x86-3260000.zip) and place them under `C:\Windows\System32`
