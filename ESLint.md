@@ -1,3 +1,6 @@
+## VSCode
+* Go to extentions and download "ESLint"
+
 ## Manual Testing
 * Type `yarn lint`
 
